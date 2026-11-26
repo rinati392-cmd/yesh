@@ -26,11 +26,10 @@
   <link rel="preconnect" href="https://use.typekit.net" crossorigin />
   <link rel="stylesheet" href="https://use.typekit.net/kcd5dtu.css" />
   <link rel="preload" as="image" href="assets/hero/YESH_video_poster.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=20261110k" />
+  <link rel="stylesheet" href="styles.css?v=20261126a" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"YESH.","description":"מיתוג נדל״ן — אסטרטגיה, זהות חזותית, דיגיטל וקריאייטיב.","areaServed":"IL","knowsLanguage":["he","en"]}</script>
-  <script src="circular-carousel.js?v=20261110k" defer></script>
-  <script src="app.js?v=20261110k" defer></script>
-  <script src="gooey-nav.js?v=20261110k" defer></script>
+  <script src="app.js?v=20261126a" defer></script>
+  <script src="gooey-nav.js?v=20261126a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">דילוג לתוכן</a>
@@ -104,24 +103,43 @@
 
     <section class="work section-space" id="work" aria-labelledby="work-title">
       <div class="shell">
-        <div class="section-heading reveal"><div><h2 id="work-title">עבודות<br><i>נבחרות.</i></h2></div><p>שלושה פרויקטים מתוך הסטודיו.<br>מותג, שפה וקמפיין - מהסימן ועד השלט.</p></div>
-        <div class="work-carousel" id="work-carousel" hidden></div>
-        <div class="work-carousel-cta" hidden><a class="link-arrow" id="work-carousel-link" href="work/tzurim.html"><span>לצפייה בפרויקט <bdi dir="ltr">TZURIM.</bdi></span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div>
-        <div class="work-grid">
-          <a class="work-card reveal" href="work/tzurim.html">
-            <span class="work-media"><img src="assets/work/tzurim/tzurim-04.jpg" width="1440" height="1440" loading="lazy" alt="פריסת ברושור של Tzurim: עמוד מגדל המגורים, מפת השכונה ועמודי תוכן בכחול ובחול" /><span class="work-expand" aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span></span>
-            <span class="work-caption"><span><strong dir="ltr">TZURIM.</strong><small>זהות / ברושור / קמפיין חוצות · ארנונה הוותיקה</small></span><span class="work-no" aria-hidden="true">01</span></span>
-          </a>
-          <a class="work-card reveal" href="work/bareket.html">
-            <span class="work-media"><img src="assets/work/bareket/bareket-02.jpg" width="414" height="414" loading="lazy" alt="מודעת עיתון של פרויקט BAREKET בירוק כהה, עם הדמיית הבניין ומשפחה בתוך האות B" /><span class="work-expand" aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span></span>
-            <span class="work-caption"><span><strong dir="ltr">BAREKET.</strong><small>שיום / זהות / מודעות · מגורי בוטיק</small></span><span class="work-no" aria-hidden="true">02</span></span>
-          </a>
-          <a class="work-card work-card--wide reveal" href="work/films.html">
-            <span class="work-media"><video class="work-video" src="assets/work/films/film-02.mp4" poster="assets/work/films/film-02.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><img src="assets/work/films/film-02.jpg" width="1080" height="1080" loading="lazy" alt="פריים מתוך סרטון נדל״ן: זוג צועד לאורך אגם בשקיעה מול מגדלי מגורים, עם הכיתוב ״לצעוד קדימה אל התחלות חדשות״" /><span class="work-expand" aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span></span>
-            <span class="work-caption"><span><strong dir="ltr">FILMS.</strong><small>סרטוני נדל״ן / סושיאל / השקה</small></span><span class="work-no" aria-hidden="true">03</span></span>
-          </a>
-        </div>
-        <div class="work-foot reveal"><span lang="en">GOOD BRANDS DON'T JUST LOOK DIFFERENT. THEY FEEL DIFFERENT.</span><a class="link-arrow" href="#contact"><span>הפרויקט הבא יכול להיות שלכם</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div>
+        <div class="section-heading"><div><h2 id="work-title">עבודות<br><i>נבחרות.</i></h2></div><p>שלושה פרויקטים. שלושה עולמות של מותג.</p></div>
+        <ul class="projects" role="list">
+          <li class="projects__lead">
+            <a class="project project--lead" href="work/tzurim.html">
+              <span class="project-media"><img src="assets/work/tzurim/tzurim-06-wide.jpg" width="1440" height="810" loading="lazy" decoding="async" alt="שלט רחוב רחב של Tzurim: ילדה מצביעה על הדמיית מגדל המגורים, לצד הסלוגן ״חווית מגורים שהיא אבן יסוד״ והלוגו, בכחול לילה" /></span>
+              <span class="project-info">
+                <strong class="project-title" dir="ltr" lang="en">TZURIM.</strong>
+                <span class="project-desc">מגדל מגורים בארנונה הוותיקה</span>
+                <span class="project-scope">לוגו ושפה חזותית · ניירת · ברושור · שילוט וחוצות · מודעות דיגיטל</span>
+                <span class="link-arrow project-more"><span>לסיפור הפרויקט</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="work/bareket.html">
+              <span class="project-media"><img src="assets/work/bareket/bareket-06.jpg" width="414" height="414" loading="lazy" decoding="async" alt="תיק בד לבן עם הלוגו של BAREKET, נישא על הכתף" style="object-position:50% 62%" /></span>
+              <span class="project-info">
+                <strong class="project-title" dir="ltr" lang="en">BAREKET.</strong>
+                <span class="project-desc">מגורי בוטיק במקור חיים</span>
+                <span class="project-scope">לוגו · דוגמה גרפית · מודעות דפוס ומובייל · מרצ׳נדייז</span>
+                <span class="link-arrow project-more"><span>לסיפור הפרויקט</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="project" href="work/films.html">
+              <span class="project-media"><img src="assets/work/films/film-02.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="פריים מתוך סרטון נדל״ן: זוג צועד לאורך אגם בשקיעה מול מגדלי מגורים, עם הכיתוב ״לצעוד קדימה אל התחלות חדשות״" /></span>
+              <span class="project-info">
+                <strong class="project-title" dir="ltr" lang="en">FILMS.</strong>
+                <span class="project-desc">סרטונים קצרים לפרויקטי נדל״ן</span>
+                <span class="project-scope">קריאייטיב וידאו · סושיאל · השקות · קמפיינים</span>
+                <span class="link-arrow project-more"><span>לסיפור הפרויקט</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+        <div class="work-foot"><span lang="en">GOOD BRANDS DON'T JUST LOOK DIFFERENT. THEY FEEL DIFFERENT.</span><a class="link-arrow" href="#contact"><span>הפרויקט הבא יכול להיות שלכם</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M20 12H4.5M10.5 6l-6 6 6 6"/></svg></a></div>
       </div>
     </section>
 
